@@ -28,7 +28,8 @@ Traité	28,813	28,81	42,19
 
 Le signal rouge diminue de 55,0 % après traitement. Nos valeurs concordent avec celles de Northbridge. Westhaven a binarisé l’image (pixels ≥ 50 = 255) avant de la mesurer : sa moyenne reflète la surface au-dessus du seuil, et non l’intensité du marquage.
 ### Graphique des résultats
-![Graphique Immunofluorescence et viabilité](https://raw.githubusercontent.com/labo-case3-pharma/osfs-case3/analyse/viability_comparison.png)
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/2bb315a3-6254-40ad-991e-a188835e85e3" />
+
 
 Viabilité apparente : vivantes / (vivantes + mortes)
 
