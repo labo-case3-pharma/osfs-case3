@@ -1,0 +1,7 @@
+team,condition,live_count,dead_count,viability_pct
+Northbridge,Before,37,6,86.05
+Northbridge,After,29,29,50.0
+Westhaven,Before,52,5,91.23
+Westhaven,After,28,27,50.91
+Notre groupe,Before,66,5,92.96
+Notre groupe,After,29,28,50.88
