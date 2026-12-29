@@ -37,3 +37,10 @@ En appliquant un seuil unique à toutes nos images, on observe bien une diminuti
 
 ## Aide de l’IA
 Pour la partie IHC, Claude a guidé les manipulations dans Fiji, écrit le code (dont celui de la figure), proposé les règles de nettoyage, et j’ai réalisé moi-même les mesures Fiji.
+## Mes fichiers
+
+![Comparaison des deux laboratoires](results/ihc/ihc_Labos.png)
+
+[Mesures Fiji retenues (CSV)](results/ihc/fiji_results.csv)
+[Export brut de Fiji (CSV)](results/ihc/IHC_fiji_resultats,csv.csv)
+[Figure avec notre analyse](results/ihc/ihc_comparison.png)
