@@ -21,11 +21,11 @@ Enfin, nous avons testé trois seuils (0–75, 0–150 et 0–200) sur l’image
 
 Les valeurs des laboratoires sont recalculées après nettoyage : doublons retirés (20 lignes IHC au départ, 16 après nettoyage), valeur manquante non remplacée, valeur impossible de 140 % écartée.
 
-![Comparaison IHC au seuil 0–150](ihc_comparison.png)
+![Comparaison IHC au seuil 0–150](results/ihc/ihc_comparison.png)
 
 Test du seuil (IHC_TRT_01) : 75 : 8,53 % ; 150 : 26,62 % ; 200 : 43,06 %.
 
-L’[export Fiji](IHC_fiji_resultats,csv.csv) contient aussi des lignes répétées, les essais de seuil et des mesures invalides (surface de 9387 ou 22750 pixels). Seules les mesures sur l’image entière (1482752 pixels) sont retenues.
+L’[export Fiji](results/ihc/IHC_fiji_resultats,csv.csv) contient aussi des lignes répétées, les essais de seuil et des mesures invalides (surface de 9387 ou 22750 pixels). Seules les mesures sur l’image entière (1482752 pixels) sont retenues.
 
 ## Interprétation
 On voit clairement la différence entre les contrôles négatifs (0,001 %) et les positifs (55,37 %). Après traitement, le marquage baisse à 30,44 %, ce qui représente une diminution d’environ 45 %. Cette baisse se situe entre celle de Northbridge (environ 28 %) et celle de Westhaven (environ 84 %).
