@@ -13,8 +13,7 @@ Dépôt de travail pour l'étude de cas **OSFS** (Case 3). Il regroupe les donn�
 
 ## Utilisation
 1. Cloner le dépôt :
-   ```bash
-   git clone <URL_DU_DEPOT>
+  
 # Crise de la reproductibilité – CASE 3
 
 ## Objectif
@@ -45,7 +44,6 @@ Traité	28,813	28,81	42,19
 
 Le signal rouge diminue de 55,0 % après traitement. Nos valeurs concordent avec celles de Northbridge. Westhaven a binarisé l’image (pixels ≥ 50 = 255) avant de la mesurer : sa moyenne reflète la surface au-dessus du seuil, et non l’intensité du marquage.
 ### Graphique des résultats
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/2bb315a3-6254-40ad-991e-a188835e85e3" />
 
 
 Viabilité apparente : vivantes / (vivantes + mortes)
@@ -68,3 +66,28 @@ Tableau récapitulatif · captures d’écran dans results.
 Assistance IA
 
 Claude (Anthropic) a guidé les manipulations, calculé des valeurs de contrôle, préparé les fichiers RAW, aidé à la correction visuelle et rédigé le code du graphique ainsi que le brouillon de cette section.
+
+
+## IHC (seuil DAB 0–150, Colour Deconvolution H DAB, image entière)
+| Surface (%) | Northbridge | Westhaven | Nous |
+|—|—|—|—|
+| Négatif | 0,07 (n=2) | 0,001 (n=3) | 0,001 (n=3) |
+| Positif | 66,61 (n=3) | 55,51 (n=3) | 55,37 (n=3) |
+| Traité | 47,98 (n=3) | 8,72 (n=2) | 30,44 (n=3) |
+| Diminution | 27,97 | 84,30 | 45,02 |
+
+Test sur IHC_TRT_01 : seuil 75 : 8,53 % ; 150 : 26,62 % ; 200 : 43,06 %.
+[Export Fiji](results/ihc/IHC_fiji_resultats,csv.csv) · [Graphique](results/ihc/ihc_comparison.png) · [Captures IF et comptage](results/results/figures/)
+
+## FAIR et qualité des données
+Problèmes : doublons, une valeur manquante, une valeur de 140 %, métriques non comparables (IF binarisée), pas de calibration physique. Doublons retirés, valeurs manquante et impossible exclues sans remplacement (34 lignes → 30).
+
+## Verdict
+Le marquage baisse après traitement, mais l’ampleur dépend du seuil. Des seuils différents selon la condition (Westhaven) faussent la comparaison. L’efficacité du traitement n’est pas démontrée.
+
+## Limites
+Le notebook, les exports Python et les graphiques de results/figures n’ont pas été recalculés : ils utilisent le seuil IHC 0–120 et d’autres comptages. Pour notre analyse, fiji_results.csv et ce README font foi. Les 4 tableaux de comptage CSV sont absents.
+
+## Contributions et aide IA
+membre-1 : Git et assemblage ; membre-2 : IHC ; membre-3 : IF et comptage ; membre-4 : qualité des données.
+IA : Claude (étapes Git, rédaction, vérification, aide IHC et code).
